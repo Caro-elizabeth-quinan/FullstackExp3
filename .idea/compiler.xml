@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="api-gateway" />
+        <module name="eureka-service" />
+        <module name="config-server" />
+      </profile>
+      <profile name="Annotation profile for videojuegos-service" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="sucursales-service" />
+        <module name="login-service" />
+        <module name="ventas-service" />
+        <module name="pedidos-service" />
+        <module name="clientes-service" />
+        <module name="boleta-service" />
+        <module name="videojuegos-service" />
+        <module name="vendedores-service" />
+        <module name="provedor-service" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="clientes-service (1)" target="25" />
+      <module name="docentes-service" target="25" />
+      <module name="estudiantes-service" target="25" />
+      <module name="eureka" target="25" />
+      <module name="reportes-service" target="25" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="api-gateway" options="-parameters" />
+      <module name="boleta-service" options="-parameters" />
+      <module name="clientes-service" options="-parameters" />
+      <module name="clientes-service (1)" options="-parameters" />
+      <module name="config-server" options="-parameters" />
+      <module name="eureka-service" options="-parameters" />
+      <module name="login-service" options="-parameters" />
+      <module name="pedidos-service" options="-parameters" />
+      <module name="provedor-service" options="-parameters" />
+      <module name="sucursales-service" options="-parameters" />
+      <module name="vendedores-service" options="-parameters" />
+      <module name="ventas-service" options="-parameters" />
+      <module name="videojuegos-service" options="-parameters" />
+    </option>
+  </component>
+</project>

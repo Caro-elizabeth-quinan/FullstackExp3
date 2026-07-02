@@ -1,0 +1,10 @@
+INSERT INTO login (email, contrasena) VALUES ('juan.perez@email.com', 'Pass1234');
+INSERT INTO login (email, contrasena) VALUES ('m.garcia@servicio.cl', 'Admin_2024');
+INSERT INTO login (email, contrasena) VALUES ('cruiz.98@webmail.com', 'Segura#98');
+INSERT INTO login (email, contrasena) VALUES ('ana.soto@empresa.com', 'Soto_Ana21');
+INSERT INTO login (email, contrasena) VALUES ('rlagos.75@portal.net', 'RbtLagos!5');
+INSERT INTO login (email, contrasena) VALUES ('mrojas.22@portal.net', 'MrcRojas#8');
+INSERT INTO login (email, contrasena) VALUES ('cperez.41@portal.net', 'CpsPerez$3');
+INSERT INTO login (email, contrasena) VALUES ('jtorres.19@portal.net', 'JttTorres&7');
+INSERT INTO login (email, contrasena) VALUES ('agarcia.63@portal.net', 'AgrGarcia*2');
+INSERT INTO login (email, contrasena) VALUES ('vfuentes.58@portal.net', 'VfnFuentes@9');
